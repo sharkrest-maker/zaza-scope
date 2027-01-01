@@ -16,9 +16,11 @@ All files of the newest version: [releases](https://github.com/sharkrest-maker/z
 
 Windows 10 (1809) or 11, 64-bit, 8 GB of memory recommended.
 
+**Free to use.** Not for sale. The source code is not public.
+
 **Not a medical device.** Decision support, research and education only: it has not been cleared for primary diagnosis or clinically validated. The ENT tools are experimental and the AI part is under development. Read the [terms of use and privacy](TERMS_EN.md).
 
-**Privacy.** Images, names and reports stay on your computer. If you allow it, the program asks this site once a day for the number of the newest version, and nothing else. There are no usage statistics.
+**Privacy.** Images, names and reports stay on your computer. Once a day the program asks this site for the number of the newest version, and nothing else; it downloads that version only when you say so. There are no usage statistics.
 
 **Windows may warn about an unknown publisher**, because the files are not signed. If the blue window "Windows protected your PC" appears, press *More info*, then *Run anyway*, but only for a file from this page (compare the SHA-256 if you are not sure).
 
@@ -35,6 +37,8 @@ Libraries and their licences: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 عارض سريع لصور DICOM على ويندوز: عرض بثلاثة مستويات، وإعادة تشكيل، ومنظر ثلاثي الأبعاد، وقياسات وتقارير وأدوات للأنف والأذن والحنجرة. يعمل بلا إنترنت.
 
 **[تنزيل البرنامج](https://github.com/sharkrest-maker/zaza-scope/releases/latest/download/ZAZA-Scope-Setup.exe)**: ملف واحد، افتحه واضغط **Install**. يضع أيقونة على سطح المكتب، ويستبدل النسخة القديمة إن وُجدت، وتبقى بياناتك كما هي. لتشغيله دون تنصيب: ملف `portable.zip` في [صفحة الإصدارات](https://github.com/sharkrest-maker/zaza-scope/releases/latest).
+
+**مجاني للاستخدام.** ليس للبيع، والشيفرة المصدرية غير منشورة.
 
 **ليس جهازًا طبيًا.** أداة لدعم القرار والبحث والتعليم، وليست مرخّصة للتشخيص الأولي. أدوات الأنف والأذن والحنجرة تجريبية، والذكاء الاصطناعي قيد التطوير. اقرأ [الشروط والخصوصية](TERMS_AR.md).
 

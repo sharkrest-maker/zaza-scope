@@ -1,6 +1,6 @@
 # ZAZA Scope - terms of use and privacy
 
-Version 2 of these terms, 27 December 2026
+Version 3 of these terms, 31 December 2026
 
 ## What the program is
 
@@ -19,7 +19,8 @@ The ENT tools have not been clinically validated: they were tested mostly on com
 ## Privacy
 
 - The program sends no images, no names, no statistics and no fault reports to anybody.
-- The only thing it asks the internet is the number of the newest version, at github.com, once a day if you allow it and when you press "Check for updates now". GitHub sees the internet address of your computer, as every website does. You can switch this off in Settings > Updates. New versions are never installed by themselves.
+- The only thing it asks the internet is the number of the newest version, at github.com: once a day and when you press "Check for updates now". This belongs to the program and cannot be switched off, so that nobody goes on working with a version whose faults are already corrected. GitHub sees the internet address of your computer, as every website does.
+- When there is a newer version, a window offers it and comes back every 2 hours. It is downloaded from github.com only when you press "Download now", and it replaces the program only when you press "Restart now".
 - The library, the measurements, the reports and the backups are on this computer and are **not encrypted**. Anyone who can use your Windows account can read them. Protect the account with a password and the drive with BitLocker or similar.
 - "Export an anonymised copy" removes the identity from the data of a file. It cannot remove a name that is printed in the picture: look at every image before you pass it on.
 - You are responsible for the patient data you open, keep or share, and for the consent and the rules that apply to it.
